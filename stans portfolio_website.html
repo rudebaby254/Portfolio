@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stanley Mwanzia - Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; background: #f9f9f9; }
+    header { background: #0d1b2a; color: #fff; padding: 2rem 1rem; text-align: center; }
+    header h1 { font-size: 2.5rem; }
+    header p { font-size: 1.2rem; }
+    nav { position: sticky; top: 0; background: #1b263b; padding: 0.5rem; text-align: center; z-index: 100; }
+    nav a { color: #fff; margin: 0 1rem; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #e0aaff; }
+    section { padding: 4rem 2rem; max-width: 1000px; margin: auto; }
+    section h2 { text-align: center; margin-bottom: 2rem; color: #1b263b; }
+    .skills, .certifications, .education, .experience, .projects { display: grid; gap: 1.5rem; }
+    .card { background: #fff; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+    .card:hover { transform: translateY(-5px); }
+    .projects .card a { color: #1b263b; font-weight: bold; text-decoration: none; }
+    .projects .card a:hover { color: #e0aaff; }
+    footer { background: #0d1b2a; color: #fff; text-align: center; padding: 2rem 1rem; margin-top: 3rem; }
+    footer a { color: #e0aaff; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in { animation: fadeInUp 1s ease forwards; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Stanley Mwanzia Ndambuki</h1>
+    <p>ICT Graduate | Technician | Developer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>A malleable and responsible graduate seeking an entry-level position in the ICT field where I can apply my skills in networking, access control, and system administration. Passionate about problem-solving, technology, and continuous learning.</p>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="card">Networking: Configuring & Troubleshooting LAN/WAN, Structured Cabling</div>
+      <div class="card">CCTV & Access Control: Hikvision, Lenel, Suprema, Bosch</div>
+      <div class="card">Programming: Python, Java, C, C++, PHP, HTML, CSS, JavaScript</div>
+      <div class="card">Database: MySQL, SQLite, SQL Server, MS Access</div>
+      <div class="card">System Admin: OS, Office Suite, SPSS</div>
+      <div class="card">Hardware: Assembly, Maintenance, Troubleshooting</div>
+    </div>
+  </section>
+
+  <section id="experience" class="fade-in">
+    <h2>Experience</h2>
+    <div class="experience">
+      <div class="card">
+        <h3>AUA Industria Limited (Sep 2023 – Mar 2024)</h3>
+        <p>Service, Project & Maintenance Technician. Duties included installation, troubleshooting, upgrades, training, and maintenance of ICT systems.</p>
+      </div>
+      <div class="card">
+        <h3>AUA Industria Limited (May – Aug 2022)</h3>
+        <p>Technician (Attachment). Hands-on with access control systems (Lenel, Suprema, GSL1000) and CCTV systems (Hikvision, Bosch, Dallmeier, Axis, Dahua).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="fade-in">
+    <h2>Education</h2>
+    <div class="education">
+      <div class="card">BSc in Information Technology – Masinde Muliro University of Science & Technology (2019–2023) | Second Class Upper</div>
+      <div class="card">Kalawa Boys High School – B- (2015–2018)</div>
+      <div class="card">Ngamu Primary School – 298 marks (2007–2014)</div>
+    </div>
+  </section>
+
+  <section id="certifications" class="fade-in">
+    <h2>Certifications</h2>
+    <div class="certifications">
+      <div class="card">Alison: Computer Networking – Digital Network Security</div>
+      <div class="card">Certified General Security Professional</div>
+      <div class="card">CGSA Access Control & CCTV Certification</div>
+      <div class="card"><a href="https://drive.google.com/drive/folders/1wD8ca6LiEi4ZyrupBiq0loTD6cMy_JS1" target="_blank">More Hikvision Certificates</a></div>
+    </div>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Unit Management System</h3>
+        <p>Web app for managing semester units and events. Built with Python Django, JavaScript, SQLite.</p>
+        <a href="https://github.com/StansIvy/Unit-management-system-" target="_blank">View on GitHub</a>
+      </div>
+      <div class="card">
+        <h3>BRT Ticket Reservation System</h3>
+        <p>Desktop booking system for bus offices in Kakamega. Built with Java & MySQL.</p>
+        <a href="https://github.com/StansIvy/BRT-Ticket-Reservation-System" target="_blank">View on GitHub</a>
+      </div>
+      <div class="card">
+        <h3>CRM System</h3>
+        <p>Web app to manage customer relationships and information. Built with Django, JavaScript, SQLite.</p>
+        <a href="https://github.com/StansIvy/CustomerRelationManagement-CRM-" target="_blank">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:stanleymwanzia17@gmail.com">stanleymwanzia17@gmail.com</a></p>
+    <p>Phone: +254 743388674 | +254 797120032</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Stanley Mwanzia Ndambuki | Built with ❤️</p>
+  </footer>
+
+  <script>
+    // Scroll animation
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = { threshold: 0.2 };
+    const appearOnScroll = new IntersectionObserver(function(entries, observer){
+      entries.forEach(entry => {
+        if(!entry.isIntersecting) return;
+        entry.target.classList.add('appear');
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+
+    faders.forEach(fader => { appearOnScroll.observe(fader); });
+  </script>
+</body>
+</html>
